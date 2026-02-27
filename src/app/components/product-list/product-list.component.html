@@ -1,0 +1,8 @@
+ <div class="articles">
+ <article *ngFor = "let product of products" >
+      <button (click) = "onDeleteProduct(product.id)">x</button>
+      <p>{{ product.id }}</p>
+      <h2>{{ product.nombre }}</h2>
+      <p>Precio: ${{ product. precio}}</p>
+     </article>
+</div>

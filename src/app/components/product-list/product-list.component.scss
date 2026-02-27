@@ -1,0 +1,36 @@
+.articles{
+    display: flex;
+    gap: 30px;
+    padding-top: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    flex-wrap: wrap;
+}
+
+article{
+    border-radius: 20px;
+    font-family: "Arimo";
+    width: 200px;
+    height: 220px;
+    box-shadow: 5px 10px 10px rgba(75, 75, 75, 0.3);
+    padding-left: 30px;
+    background-color: #ead3f3;
+}
+
+button{
+    border: none;
+    font-weight: 500;
+    padding-left: 170px;
+    padding-top: 10px;
+    background: none;
+    font-size: 20px;
+
+    &:hover{
+        cursor: pointer
+    }
+}
+
+h2{
+    padding-bottom: 30px;
+}
+
