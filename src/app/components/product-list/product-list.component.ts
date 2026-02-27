@@ -1,4 +1,5 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Product } from '../../models/product';
 
 @Component({
   selector: 'app-product-list',
@@ -7,9 +8,9 @@ import { Component, EventEmitter, Input, Output } from '@angular/core';
 })
 export class ProductListComponent {
 
-  @Input() products: any[] = [];
+  @Input() products: Product[] = [];
 
-   @Output() deleteProduct: EventEmitter<any> = new EventEmitter();
+   @Output() deleteProduct = new EventEmitter();
     
    onDeleteProduct(id: number){
     this.deleteProduct.emit(id);

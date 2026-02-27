@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Product } from './models/product';
 
 @Component({
   selector: 'app-root',
@@ -7,10 +8,10 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
 
-      products: any[] = [];
+      products: Product[] = [];
       id = 1;
 
-      addProducts(product: any){
+      addProducts(product: Product){
         product.id = this.id;
         this.id++;
 

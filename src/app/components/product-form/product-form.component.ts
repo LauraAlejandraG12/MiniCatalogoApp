@@ -1,4 +1,5 @@
 import { Component, EventEmitter, Output} from '@angular/core';
+import { Product } from '../../models/product';
 
 
 @Component({
@@ -12,10 +13,10 @@ export class ProductFormComponent {
     nombre: String = '';
     precio: number = 0;
 
-    @Output() productCreated: EventEmitter<any> = new EventEmitter();
+    @Output() productCreated: EventEmitter<Product> = new EventEmitter<Product>();
 
   onProductCreated() {
-    const product = {
+    const product: Product = {
         id: this.id,
         nombre: this.nombre,
         precio: this.precio
