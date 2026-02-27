@@ -1,5 +1,5 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
-import { Product } from '../../models/product';
+import { Product } from '../../Interface/product';
 
 @Component({
   selector: 'app-product-list',
